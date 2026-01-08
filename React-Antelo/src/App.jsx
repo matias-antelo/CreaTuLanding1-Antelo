@@ -5,7 +5,7 @@ function App() {
   return (
     <div>
       <NavBar />
-      <ItemListContainer greeting="¡Bienvenidos a ElectrOnline!" />
+      <ItemListContainer bienvenida="¡Bienvenidos a ElectrOnline!" />
     </div>
   );
 }
